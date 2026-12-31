@@ -7,7 +7,7 @@ public:
         int mid=0;
         int ans=INT_MAX;
         while(l<h){
-            mid=l+(h-l)/2;
+            mid=(l+h)/2;
             if(nums[mid]>nums[h]){
                 l=mid+1;
             }else{
